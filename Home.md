@@ -1,0 +1,3 @@
+cribbage-play-random-statistics is a the implementation of [SMART/INVEST](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/) Agile story "As a cribbage researcher I want to know how well randomly playing cribbage players perform against one from a start score of zero to zero so that I have a baseline against which I can measure other cribbage play algorithms from the same zero to zero start score."
+
+That story is a part of the larger vision of creating a better than all humans any number of players cribbage player.  R&D themes, initiatives and epics to be identified shortly.  (Agile reference: https://www.atlassian.com/agile/agile-roadmap; research and R&D planning guides should also be added here.)
