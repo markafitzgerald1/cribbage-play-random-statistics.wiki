@@ -1,4 +1,8 @@
-cribbage-play-random-statistics is a research and development tool to be used as a part of my overall [vision](https://www.atlassian.com/blog/agile/getting-roadmap-right-tips-and-tricks-from-our-planning-experts) of creating a software product which plays, analyzes and assists humans in the play and analysis of cribbage games with any number of players provably better than any human is known to be able to play or analyze cribbage.
+cribbage-play-random-statistics is a research and development tool to be used as a part of my overall [vision](https://www.atlassian.com/blog/agile/getting-roadmap-right-tips-and-tricks-from-our-planning-experts) of creating a software product which plays, analyzes and assists humans in the play, practice and analysis of cribbage games with any number of players provably better than any human is known to be able to play or analyze cribbage.  The target group of users or personas of this vision is:
+* cribbage play researchers (user interested in making new discoveries about skillful cribbage play),
+* cribbage play analysts (user interested in deeply and scientifically analyzing the play of cribbage games),
+* cribbage play practicers (user interested in increasing their cribbage play skill level through game and game element practice) and
+* striving cribbage players (user interested in playing cribbage games against high level opponents).
 
 The product [Hero metric](https://www.atlassian.com/blog/agile/getting-roadmap-right-tips-and-tricks-from-our-planning-experts) is statistical confidence level that the product's taken or suggested play actions result in or would result in wins in more than 50% of complete games played against the N-1 statistically best, non-collaborating living human N-player cribbage players for all N between 2 and 11, inclusive.
 
