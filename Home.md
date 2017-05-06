@@ -1,5 +1,5 @@
 cribbage-play-random-statistics is a research and development tool to be used as a part of my overall [vision](https://www.atlassian.com/blog/agile/getting-roadmap-right-tips-and-tricks-from-our-planning-experts) of creating a software product which plays, analyzes and assists humans in the play, practice and analysis of cribbage games with any number of players provably better than any human is known to be able to play or analyze cribbage.  The target group of users or personas of this vision is:
-* cribbage play researchers (user interested in making new discoveries about skillful cribbage play),
+* cribbage play researchers (user interested in making and sharing via published documents and/or working software new discoveries about skillful cribbage play),
 * cribbage play analysts (user interested in deeply and scientifically analyzing the play of cribbage games),
 * cribbage play practicers (user interested in increasing their cribbage play skill level through game and game element practice) and
 * striving cribbage players (user interested in playing cribbage games against high level opponents).
